@@ -70,28 +70,45 @@ Developed an interactive Hospital Emergency Room Dashboard to monitor patient ac
 
 Data Analyst Fresher
 
-📸 Dashboard Screenshots
+
+## Dashboard Screenshots
 
 1. Hospital Emergency Room Dashboard
 
-This is the main dashboard showing overall hospital emergency room performance, including total patients, average waiting time, and patient satisfaction.
+Objective:
 
-"Hospital Dashboard" (Hospital_Dashboard.png)
+The main objective of this dashboard is to monitor and analyze overall hospital emergency room performance. It helps track total patient visits, average waiting time, patient satisfaction, and admission status. It provides a clear overview of hospital operations and helps identify areas that require improvement.
 
-2. Patient Statistics
+Key Highlights:
 
-This report provides insights into patient statistics and distribution.
+- Monitor total number of patients.
+- Analyze average waiting time.
+- Track patient satisfaction scores.
+- Understand patient admission status.
+- Analyze monthly emergency room performance.
 
-"Patient Statistics" (Patient_Statification.png)
+![Hospital Dashboard](./Hospital_Dashboard.png)
 
-3. Daily Number of Emergency Patients
+2.Patient Satisfaction
 
-This report shows the daily emergency patient trends.
+Objective:
 
-"Daily Emergency Patients" (Daily_No_of_Patient_Emergency.png)
+The objective of this chart is to analyze patient satisfaction levels in the hospital. It helps understand how satisfied patients are with the emergency room services and identify variations in patient feedback.
+
+![Patient Statistics](./Patient_Statification.png)
+
+3. Daily Number of Patients in Emergency
+
+Objective:
+
+The objective of this chart is to track the number of patients visiting the emergency room each day. It helps identify daily patient trends, busy days, and changes in emergency room workload.
+
+![Daily Emergency Patients](./Daily_No_of_Patient_Emergency.png)
 
 4. Average Waiting Time
 
-This report provides an overview of patient waiting time.
+The objective of this chart is to analyze the average waiting time of patients in the emergency room. It helps monitor delays and understand how long patients wait before receiving medical attention.
 
-"Average Waiting Time" (Wait_Time_Average.png)
+![Average Waiting Time](./Wait_Time_Average.png)
+
+
