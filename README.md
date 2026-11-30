@@ -48,11 +48,6 @@ Data Analysis
 - Department-wise patient distribution
 - Monthly patient trends
 
-📁 Project Files
-
-- Hospital Dashboard Excel File
-- Dashboard Screenshots
-
 💡 Skills Demonstrated
 
 - Data Cleaning
