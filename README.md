@@ -69,3 +69,29 @@ Developed an interactive Hospital Emergency Room Dashboard to monitor patient ac
 👩‍💻 Author
 
 Data Analyst Fresher
+
+📸 Dashboard Screenshots
+
+1. Hospital Emergency Room Dashboard
+
+This is the main dashboard showing overall hospital emergency room performance, including total patients, average waiting time, and patient satisfaction.
+
+"Hospital Dashboard" (Hospital_Dashboard.png)
+
+2. Patient Statistics
+
+This report provides insights into patient statistics and distribution.
+
+"Patient Statistics" (Patient_Statification.png)
+
+3. Daily Number of Emergency Patients
+
+This report shows the daily emergency patient trends.
+
+"Daily Emergency Patients" (Daily_No_of_Patient_Emergency.png)
+
+4. Average Waiting Time
+
+This report provides an overview of patient waiting time.
+
+"Average Waiting Time" (Wait_Time_Average.png)
