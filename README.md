@@ -66,9 +66,6 @@ Data Analysis
 
 Developed an interactive Hospital Emergency Room Dashboard to monitor patient activity, analyze waiting times, evaluate satisfaction, and understand hospital performance through meaningful insights.
 
-👩‍💻 Author
-
-Data Analyst Fresher
 
 
 ## Dashboard Screenshots
@@ -109,5 +106,11 @@ The objective of this chart is to track the number of patients visiting the emer
 The objective of this chart is to analyze the average waiting time of patients in the emergency room. It helps monitor delays and understand how long patients wait before receiving medical attention.
 
 ![Average Waiting Time](./Wait_Time_Average.png)
+
+## 👩‍💻 Author
+
+**Himanshi Sharma**
+
+**Data Analyst Fresher**
 
 
