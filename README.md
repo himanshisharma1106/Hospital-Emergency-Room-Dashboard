@@ -103,8 +103,7 @@ Objective:
 
 The objective of this chart is to track the number of patients visiting the emergency room each day. It helps identify daily patient trends, busy days, and changes in emergency room workload.
 
-![Daily Emergency Patients](./Daily_No_of_Patient_Emergency.png)
-
+![Daily Number of Patients](./Daily_No_of_Patient_Emergency.png)
 4. Average Waiting Time
 
 The objective of this chart is to analyze the average waiting time of patients in the emergency room. It helps monitor delays and understand how long patients wait before receiving medical attention.
